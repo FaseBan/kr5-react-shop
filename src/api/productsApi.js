@@ -1,8 +1,4 @@
-/*
- * API/mock-слой для загрузки товаров.
- * На текущем этапе данные загружаются из /products.json через fetch().
- * При подключении backend API достаточно заменить API_URL на эндпоинт сервера.
- */
+// Загрузка товаров из public/products.json (при подключении бэкенда меняется только API_URL)
 const API_URL = '/products.json';
 
 export async function getProducts(signal) {
